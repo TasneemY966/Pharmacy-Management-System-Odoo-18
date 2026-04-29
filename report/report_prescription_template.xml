@@ -1,0 +1,86 @@
+<odoo>
+    <template id="report_prescription_template">
+
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+
+                <t t-foreach="docs" t-as="rec">
+
+                    <!-- Header -->
+                    <div class="text-center" style="margin-bottom:20px;">
+                        <h2 style="margin:0;"> Al-Shifa Pharmacy</h2>
+                        <p style="margin:0; font-size:12px;">Prescription Receipt</p>
+                    </div>
+
+                    <!-- Info Section -->
+                    <div style="margin-bottom:20px;">
+                        <table style="width:100%; font-size:13px;">
+                            <tr>
+                                <td><strong>Reference:</strong> <span t-esc="rec.name"/></td>
+                                <td><strong>Date:</strong> <span t-esc="rec.date"/></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Patient:</strong> <span t-esc="rec.patient_name"/></td>
+                                <td><strong>Doctor:</strong> <span t-esc="rec.doctor_name"/></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Pharmacist:</strong> <span t-esc="rec.pharmacist_id.name"/></td>
+                                <td><strong>Status:</strong> <span t-esc="rec.state"/></td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <!-- Lines Table -->
+                    <table style="width:100%; border-collapse:collapse; font-size:13px;">
+                        <thead>
+                            <tr style="background:#f2f2f2;">
+                                <th style="border:1px solid #000; padding:6px;">Medicine</th>
+                                <th style="border:1px solid #000; padding:6px;">Lot</th>
+                                <th style="border:1px solid #000; padding:6px;">Quantity</th>
+                                <th style="border:1px solid #000; padding:6px;">Unit Price</th>
+                                <th style="border:1px solid #000; padding:6px;">Subtotal</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr t-foreach="rec.line_ids" t-as="line">
+                                <td style="border:1px solid #000; padding:6px;">
+                                    <span t-esc="line.medicine_id.name"/>
+                                </td>
+                                <td style="border:1px solid #000; padding:6px;">
+                                    <span t-esc="line.lot_id.name"/>
+                                </td>
+                                <td style="border:1px solid #000; padding:6px;">
+                                    <span t-esc="line.quantity"/>
+                                </td>
+                                <td style="border:1px solid #000; padding:6px;">
+                                    <span t-esc="line.unit_price"/>
+                                </td>
+                                <td style="border:1px solid #000; padding:6px;">
+                                    <span t-esc="line.subtotal"/>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    
+                    <div style="margin-top:20px; text-align:right;">
+                        <h3>
+                            Total: 
+                            <span t-esc="rec.amount_total"/>
+                        </h3>
+                    </div>
+
+                    
+                    <div style="margin-top:40px;">
+                        <p><strong>Pharmacist Signature:</strong></p>
+                        <div style="border-bottom:1px solid #000; width:200px;"></div>
+                    </div>
+
+                </t>
+
+            </t>
+        </t>
+
+    </template>
+</odoo>

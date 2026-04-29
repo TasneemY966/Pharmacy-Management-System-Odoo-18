@@ -1,0 +1,10 @@
+<odoo>
+    <record id="action_report_sale_excel" model="ir.actions.report">
+        <field name="name">Export to Excel</field>
+        <field name="model">prescription.export.wizard</field>
+        <field name="report_type">xlsx</field>
+        <field name="report_name">pharmacy_management.report_sale_xlsx</field>
+        <field name="binding_model_id" ref="model_ph_prescription"/>
+        <field name="binding_type">report</field>
+    </record>
+</odoo>

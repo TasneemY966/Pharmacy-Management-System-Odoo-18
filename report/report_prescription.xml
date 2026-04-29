@@ -1,0 +1,10 @@
+<odoo>
+    <record id ="action_report_pre" model = "ir.actions.report">
+        <field name = "name">Prescription pdf</field>
+        <field name = "model">ph.prescription</field>
+        <field name = "report_type">qweb-pdf</field>
+        <field name = "binding_type">report</field>
+        <field name = "binding_model_id" ref = "model_ph_prescription"/>
+        <field name = "report_name">pharmacy_management.report_prescription_template</field>
+    </record>
+</odoo>

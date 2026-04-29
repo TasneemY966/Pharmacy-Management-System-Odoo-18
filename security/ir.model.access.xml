@@ -1,0 +1,25 @@
+<odoo>
+
+    
+    <record id="access_prescription_pharmacist" model="ir.model.access">
+        <field name="name">Prescription Pharmacist Access</field>
+        <field name="model_id" ref="model_ph_prescription"/>
+        <field name="group_id" ref="pharmacy_management.group_pharmacist"/>
+        <field name="perm_read" eval="1"/>
+        <field name="perm_write" eval="1"/>
+        <field name="perm_create" eval="1"/>
+        <field name="perm_unlink" eval="0"/>
+    </record>
+
+    
+    <record id="access_prescription_manager" model="ir.model.access">
+        <field name="name">Prescription Manager Access</field>
+        <field name="model_id" ref="model_ph_prescription"/>
+        <field name="group_id" ref="pharmacy_management.group_manager"/>
+        <field name="perm_read" eval="1"/>
+        <field name="perm_write" eval="1"/>
+        <field name="perm_create" eval="1"/>
+        <field name="perm_unlink" eval="1"/>
+    </record>
+
+</odoo>

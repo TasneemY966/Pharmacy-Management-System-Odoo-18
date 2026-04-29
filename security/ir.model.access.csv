@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ph_prescription,access_ph_prescription,pharmacy_management.model_ph_prescription,base.group_user,1,1,1,1
+access_ph_prescription_line,access_ph_prescription_line,pharmacy_management.model_ph_prescription_line,base.group_user,1,1,1,1
+access_prescription_export_wizard,access_prescription_export_wizard,model_prescription_export_wizard,base.group_user,1,1,1,1

@@ -1,0 +1,11 @@
+<odoo>
+    <data>
+        <record id = "squence_for_course" model = "ir.sequence">
+            <field name = "name">seq name</field>
+            <field name = "code">seq_name</field>
+            <field name = "prefix">Pres</field>
+            <field name = "padding">5</field>
+
+        </record>
+    </data>
+</odoo>

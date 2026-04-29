@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+
+    <menuitem id="menu_pharmacy_root"
+            name="Pharamcy"
+            sequence="10"/>
+
+  
+    <menuitem id="menu_medicines"
+            name="medicine"
+            parent="menu_pharmacy_root"
+            action="action_medicine_list"
+            sequence="1"
+            />
+
+    <menuitem id="menu_prescriptions"
+            name="prescription"
+            parent="menu_pharmacy_root"
+            action="action_prescription_list"
+            sequence="2"
+            />
+
+    <menuitem id="menu_export_excel"
+        name="Export to Excel"
+        parent="menu_pharmacy_root"
+        action="action_export_wizard"
+        groups="pharmacy_management.group_manager"
+        sequence="3"
+        />
+
+</odoo>
